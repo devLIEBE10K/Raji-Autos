@@ -1,0 +1,6 @@
+{
+  "name": "RAJI AUTOS",
+  "description": "Exclusive luxury automotive dealership specializing in sports cars, flagship SUVs, executive sedans, and collector exotics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
